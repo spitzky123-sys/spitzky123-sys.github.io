@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Paint Trails</title><meta name="description" content="Slide paint blocks, mix colors and paint a gallery of pictures, one piece at a time."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap"><link rel="icon" href="img/icon-512.png"><style>
+:root{color-scheme:light;--bg:#f3ece0;--paper:#fbf7ef;--ink:#33261d;--muted:#6f5e50;--line:rgba(51,38,29,.14);--gold:#e0a72a;--red:#e8483f;--blue:#3c7ff0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Baloo 2",ui-rounded,system-ui,sans-serif}
+a{color:#1f5fd0}
+.wrap{max-width:980px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+header{padding-block:28px 8px;display:flex;align-items:center;gap:14px}
+header img{width:56px;height:56px;border-radius:14px;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+header b{font-size:22px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-block:24px;color:var(--muted);font-size:15px}
+footer a{margin-right:16px}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:24px 8px}
+h1{font-size:clamp(40px,6vw,60px);line-height:1.02;margin:0 0 12px;letter-spacing:-.02em;font-weight:800}
+h1 .r{color:var(--red)} h1 .b{color:var(--blue)}
+.lead{font-size:19px;color:var(--muted);margin:0 0 20px;max-width:34em}
+.cta{display:inline-block;background:var(--gold);color:#3b2600;font-weight:800;font-size:19px;padding:12px 22px;border-radius:14px;text-decoration:none;box-shadow:0 4px 0 #a97611}
+.hero .phone{justify-self:center;width:min(300px,100%);border-radius:28px;border:8px solid #2b2238;box-shadow:0 18px 40px rgba(0,0,0,.25);display:block}
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.feat{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px}
+.feat b{display:block;font-size:18px} .feat span{color:var(--muted);font-size:15px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:36px}
+.shots img{width:100%;border-radius:16px;border:1px solid var(--line);display:block}
+@media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr)}.feats{grid-template-columns:minmax(0,1fr)}}
+</style></head><body><header class="wrap"><img src="img/icon-512.png" alt=""><b>Paint Trails</b></header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <h1>Paint a gallery, <span class="r">one slide</span> at a <span class="b">time</span>.</h1>
+      <p class="lead">Swipe a paint block and it slides until it bumps into something, painting every tile it crosses. Cross your trails to mix colors, and every level you solve paints a real piece of a picture.</p>
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.painttrails.game">Get it on Google Play</a>
+    </div>
+    <img class="phone" src="img/screenshot-1.png" alt="Paint Trails gameplay">
+  </section>
+  <section class="feats">
+    <div class="feat"><b>135 handmade puzzles</b><span>Fifteen paintings, nine pieces each, from a sunflower to a lighthouse at dusk.</span></div>
+    <div class="feat"><b>Always solvable</b><span>Every level is checked by a solver, so there's always a way, and three stars for the fewest moves.</span></div>
+    <div class="feat"><b>Color-blind friendly</b><span>Optional marks for every color, plus a gentle tutorial, undo and hints.</span></div>
+  </section>
+  <section class="shots"><img src="img/screenshot-2.png" alt="Paint Trails screenshot"><img src="img/screenshot-3.png" alt="Paint Trails screenshot"><img src="img/screenshot-4.png" alt="Paint Trails screenshot"><img src="img/screenshot-5.png" alt="Paint Trails screenshot"><img src="img/screenshot-6.png" alt="Paint Trails screenshot"></section>
+</main><footer class="wrap"><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a><a href="mailto:spitzky123@gmail.com">spitzky123@gmail.com</a><div>© 2026 Cal25 Studios</div></footer></body></html>
